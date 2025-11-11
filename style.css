@@ -1,0 +1,147 @@
+body {
+
+  font-family: "Poppins", sans-serif;
+
+  background: linear-gradient(135deg, #0a0a0a, #1b1b1b);
+
+  color: #fff;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  margin: 0;
+
+  text-align: center;
+
+}
+
+.screen {
+
+  display: none;
+
+  width: 90%;
+
+  max-width: 400px;
+
+  background: #121212;
+
+  padding: 2rem;
+
+  border-radius: 16px;
+
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+
+}
+
+.screen.active {
+
+  display: block;
+
+}
+
+h1, h2 {
+
+  color: #00bcd4;
+
+  margin-bottom: 1.5rem;
+
+}
+
+p {
+
+  font-size: 0.95rem;
+
+  color: #ccc;
+
+}
+
+button {
+
+  background: #00bcd4;
+
+  border: none;
+
+  color: #fff;
+
+  font-weight: bold;
+
+  padding: 0.8rem 1.2rem;
+
+  border-radius: 8px;
+
+  margin-top: 1.5rem;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+}
+
+button:hover {
+
+  background: #0097a7;
+
+}
+
+label {
+
+  display: block;
+
+  margin-top: 1.2rem;
+
+  color: #ccc;
+
+  font-size: 0.9rem;
+
+}
+
+.arts-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 1rem;
+
+}
+
+.art-btn {
+
+  background: #1e1e1e;
+
+  border: 1px solid #00bcd4;
+
+  color: #00bcd4;
+
+  padding: 1rem;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+
+}
+
+.art-btn:hover {
+
+  background: #00bcd4;
+
+  color: #000;
+
+}
+
+#back-btn {
+
+  background: transparent;
+
+  border: 1px solid #00bcd4;
+
+  margin-bottom: 1rem;
+
+  font-size: 0.9rem;
+
+}
